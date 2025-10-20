@@ -1,0 +1,8 @@
+org\example\database\DatabaseManager.class
+org\example\database\DatabaseConnection.class
+org\example\model\Reservation.class
+org\example\model\Admin.class
+org\example\model\Payment.class
+org\example\model\Hotel.class
+org\example\model\Room.class
+org\example\model\Tourist.class
